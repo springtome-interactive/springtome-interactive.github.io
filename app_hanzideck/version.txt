@@ -1,5 +1,5 @@
 {
-    "iteration": 27,
-    "version": "1.16.4",
-    "message": "Added 148 new character entries in the dictionary:\n妡嚐汙濕艶粿崁塭迺摃湳碁怐煏餔踇骹蜑祐璟璿晞晧畯叡倣偺儐儔剴勗啣嚶囁壙姍媼彫徬慇懍搾撚枴梱櫂櫝歟歿浬濬燄燐犖獰獺玀琍琺琿甽瘉瘍礪礫篛簍簑籐絃綑綞綰綾緇縑縲繅羶臏菴萵蓆蘗訐証詁誥諍譁跼輜轔鈐鈸鉋鉑銻鍍鏃鏍鏑鏗鏘鏜鏝鏤鐃鐳靄靨餽驃髏鰍鼇齣鯁鐫驁縐櫺搵鏵獴鸛鮁騍鷚鴝鶥鶲鵐鵙鳽鸌闍磑吽肏瀍㹴磣崍鮍偲殜蕁"
+    "iteration": 28,
+    "version": "1.17.0",
+    "message": "• Added Suspend / Unsuspend feature for deck entries. Suspended entries stay excluded from quiz until manually unsuspended.\n• Added a Filter popup in Edit Entries.\n• Added Edit Entry from the SRS Statistics screen.\n• Fixed Practice/Quiz Learned/Unlearned filters to include SRS progress and stop falling back to all entries when empty.\n•  Fixed where edit entry menu got stuck when closing Hint menu."
 }
