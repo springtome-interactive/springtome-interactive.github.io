@@ -1,5 +1,5 @@
 {
-    "iteration": 28,
-    "version": "1.17.0",
-    "message": "• Added Suspend / Unsuspend feature for deck entries. Suspended entries stay excluded from quiz until manually unsuspended.\n• Added a Filter popup in Edit Entries.\n• Added Edit Entry from the SRS Statistics screen.\n• Fixed Practice/Quiz Learned/Unlearned filters to include SRS progress and stop falling back to all entries when empty.\n•  Fixed where edit entry menu got stuck when closing Hint menu."
+    "iteration": 29,
+    "version": "1.18.0",
+    "message": "• New Minigame: Endless Flash\n• Minor Fix: Fixed unsharp fonts in Light Mode"
 }

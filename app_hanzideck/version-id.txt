@@ -1,5 +1,5 @@
 {
-    "iteration": 28,
-    "version": "1.17.0",
-    "message": "• Menambahkan fitur Tangguhkan (Suspend) untuk entri deck. Entri yang ditangguhkan tidak akan muncul di quiz hingga diaktifkan kembali.\n• Menambahkan popup Filter di Edit Entri.\n• Menambahkan opsi Edit Entri langsung dari layar Statistik SRS.\n• Perbaikan filter Sudah/Belum Dipelajari di Latihan/Kuis agar memperhitungkan progres SRS dan tidak memuat semua entri saat kosong.\n• Perbaikan menu edit entry yang macet setelah menutup menu Petunjuk."
+    "iteration": 29,
+    "version": "1.18.0",
+    "message": "• Minigame Baru: Endless Flash\n• Perbaikan Minor: Perbaikan font yang tidak tajam di Mode Cerah"
 }
