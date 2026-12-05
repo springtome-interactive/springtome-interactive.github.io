@@ -1,5 +1,5 @@
 {
-    "iteration": 29,
-    "version": "1.18.0",
-    "message": "• Minigame Baru: Endless Flash\n• Perbaikan Minor: Perbaikan font yang tidak tajam di Mode Cerah"
+    "iteration": 30,
+    "version": "1.18.2",
+    "message": "• Penambahan fitur hapus entri duplikat\n• Penambahan menu edit entri di Kuis Kemiripan dan Endless Flash\n• Perbaikan input goresan yang masih aktif saat modal tertentu terbuka\n• Perbaikan saran otomatis yang menutupi area Kata saat mengedit entri di kuis goresan\n• Peningkatan performa"
 }

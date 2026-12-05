@@ -1,5 +1,5 @@
 {
-    "iteration": 29,
-    "version": "1.18.0",
-    "message": "• New Minigame: Endless Flash\n• Minor Fix: Fixed unsharp fonts in Light Mode"
+    "iteration": 30,
+    "version": "1.18.2",
+    "message": "• Added a feature to remove duplicate entries\n• Added an Edit Entry menu in Similarity Quiz and Endless Flash\n• Fixed an issue where stroke input was not suspended when a modal is open\n• Fixed an issue where the suggestion list covered the Word field when editing an entry during a strokes quiz\n• Performance improvements"
 }
