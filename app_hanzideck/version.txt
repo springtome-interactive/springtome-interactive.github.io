@@ -1,5 +1,5 @@
 {
-    "iteration": 30,
-    "version": "1.18.2",
-    "message": "• Added a feature to remove duplicate entries\n• Added an Edit Entry menu in Similarity Quiz and Endless Flash\n• Fixed an issue where stroke input was not suspended when a modal is open\n• Fixed an issue where the suggestion list covered the Word field when editing an entry during a strokes quiz\n• Performance improvements"
+    "iteration": 31,
+    "version": "1.18.3",
+    "message": "• TOCFL deck updates\n• Fixed an issue where TOCFL deck import buttons imported the wrong deck"
 }

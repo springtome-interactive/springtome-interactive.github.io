@@ -1,5 +1,5 @@
 {
-    "iteration": 30,
-    "version": "1.18.2",
-    "message": "• Penambahan fitur hapus entri duplikat\n• Penambahan menu edit entri di Kuis Kemiripan dan Endless Flash\n• Perbaikan input goresan yang masih aktif saat modal tertentu terbuka\n• Perbaikan saran otomatis yang menutupi area Kata saat mengedit entri di kuis goresan\n• Peningkatan performa"
+    "iteration": 31,
+    "version": "1.18.3",
+    "message": "• Pembaruan deck TOCFL\n• Perbaikan tombol Impor deck TOCFL yang mengimpor deck yang salah"
 }
