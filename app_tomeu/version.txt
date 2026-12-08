@@ -1,0 +1,5 @@
+{
+    "iteration": 17,
+    "version": "1.8.5",
+    "message": "• Opening a playlist now auto-scrolls to the current item.\n• Video playback pauses during subtitle generation and translation, then resumes automatically when done.\n• Videos auto-play on open when the primary subtitle is already loaded.\n• Improved Pinyin accuracy for 娜 (nà), 姊姊 (jiějie), and 學姊 (xuéjiě)."
+}

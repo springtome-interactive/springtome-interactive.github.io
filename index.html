@@ -1,261 +1,244 @@
 ﻿<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-base=".">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="Hanzi Deck: A Chinese character strokes writing and vocabularies learning app.">
-    <meta name="keywords" content="mandarin, hanzi, chinese, write, writing, strokes, skritter, duolingo">
+    <meta name="description" content="Springtome Interactive. Home of Hanzi Deck and Tomeu.">
+    <meta name="keywords" content="Springtome Interactive, Hanzi Deck, Tomeu, Mandarin, Chinese learning, hanzi strokes, Chinese e-reader, sentence mining, SRS, HSK, TOCFL">
     <meta name="author" content="Springtome Interactive">
-    <meta property="og:title" content="Hanzi Deck - Chinese Strokes">
-    <meta property="og:description" content="Hanzi Deck is a Chinese character learning app designed to help you master strokes writing, memorize, and build vocabulary at your own pace and choice.">
-    <meta property="og:image" content="featuredimage.png">
+
+    <meta property="og:title" content="Springtome Interactive">
+    <meta property="og:description" content="Home of Hanzi Deck and Tomeu.">
+    <meta property="og:image" content="https://springtome.app/images/springtome_divine_icon_dark_padded.png">
     <meta property="og:url" content="https://springtome.app">
+    <meta property="og:type" content="website">
+
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Hanzi Deck - Chinese Strokes">
-    <meta name="twitter:description" content="A Chinese character strokes writing and vocabularies learning app.">
-    <meta name="twitter:image" content="featuredimage.png">
-    <title>Hanzi Deck - Learn Chinese Character Strokes Writing</title>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
-	<link rel="icon" type="image/x-icon" href="./favicon.ico">
-    <style>
-        body {
-            margin: 0;
-            padding: 0;
-            font-family: 'Arial', sans-serif;
-            background-color: #1e1e2f;
-            color: #ffffff;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-direction: column;
-            min-height: 100vh;
-        }
+    <meta name="twitter:title" content="Springtome Interactive">
+    <meta name="twitter:description" content="Home of Hanzi Deck and Tomeu.">
+    <meta name="twitter:image" content="https://springtome.app/images/springtome_divine_icon_dark_padded.png">
 
-        .container {
-            text-align: center;
-            max-width: 800px;
-            padding: 20px;
-        }
+    <title>Springtome Interactive</title>
 
-        .icon {
-            font-size: 4rem;
-            color: #a064ff;
-            margin-bottom: 20px;
-        }
+    <link rel="icon" type="image/png" href="./images/springtome_divine_icon_dark.png">
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
 
-        .app-name {
-            font-size: 2.5rem;
-            font-weight: bold;
-            margin: 10px 0;
-        }
-
-        .tagline {
-            font-size: 1.2rem;
-            margin-bottom: 20px;
-            color: #b3b3cc;
-        }
-
-        .support {
-            font-size: 1rem;
-            margin-bottom: 20px;
-            color: #b3b3cc;
-        }
-
-        .screenshots {
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-            flex-wrap: wrap;
-            margin-bottom: 30px;
-        }
-
-        .screenshot {
-            width: calc(100vw / 5);
-            max-width: 320px;
-            aspect-ratio: 9 / 16;
-            background-color: #333;
-            border: 2px solid #555;
-            border-radius: 10px;
-            background-size: cover;
-            background-position: center;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
-        }
-
-        .description {
-            font-size: 1rem;
-            line-height: 1.6;
-            color: #ccccdd;
-            margin-bottom: 30px;
-			text-align: justify;
-            background-color: #18182155;
-			padding: 25px 25px 25px 25px;
-        }
-
-        .playstore-button {
-            background-color: #5a4fcf;
-            border: none;
-            border-radius: 5px;
-            padding: 15px 30px;
-            color: #ffffff;
-            font-size: 1rem;
-            display: inline-flex;
-            align-items: center;
-            text-decoration: none;
-            transition: background-color 0.3s;
-        }
-
-        .playstore-button:hover {
-            background-color: #4638b8;
-        }
-
-        .playstore-button i {
-            margin-right: 10px;
-        }
-
-        @media (max-width: 768px) {
-            .icon {
-                font-size: 3rem;
-            }
-
-            .app-name {
-                font-size: 2rem;
-            }
-
-            .tagline {
-                font-size: 1rem;
-            }
-
-            .support {
-                font-size: 0.9rem;
-            }
-
-            .screenshot {
-                width: calc(100vw / 3);
-                max-width: 120px;
-            }
-
-            .description {
-                font-size: 0.9rem;
-            }
-
-            .playstore-button {
-                font-size: 0.9rem;
-                padding: 10px 20px;
-            }
-        }
-		
-        .copyright {
-            font-size: 0.8rem;
-            margin-bottom: 30px;
-            color: #b3b3cc;
-        }
-
-    </style>
-	<!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16838653589"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW-16838653589'); </script>
-	<!-- Event snippet for Page view (1) conversion page -->
-	<script>
-	  gtag('event', 'conversion', {'send_to': 'AW-16838653589/RpIcCK-5j5gaEJXtpd0-'});
-	</script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16838653589"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'AW-16838653589');
+        gtag('event', 'conversion', {'send_to': 'AW-16838653589/RpIcCK-5j5gaEJXtpd0-'});
+    </script>
 </head>
 <body>
-    <div class="container">
-        <div class="icon">
-            <img src="HanziDeckLogoBG512.png" width="200" height="200"></img>
-        </div>
-        <div class="app-name">Hanzi Deck</div>
-        <div class="tagline">A Chinese character strokes writing and vocabularies learning app.</div>
-        <a id="google-playstore-button" class="playstore-button" href="https://play.google.com/store/apps/details?id=com.springtomeinteractive.hanzideck" target="_blank">
-            <i class="fab fa-google-play"></i>
-            Get it on Google Play
-        </a>
-		<br><br><br><br><br>
-        <div class="support">Support us to develop an iOS version:</div>
-		<a id="donate-button" class="playstore-button" href="https://ko-fi.com/hanzideck" target="_blank">
-            <i class="fa-solid fa-hand-holding-dollar"></i>
-			Donate
-        </a>
-		
-		<br>
-		<br>
-		<br>
-		<div class="screenshots">
-            <div class="screenshot" style="background-image: url('images/SS1.png');"></div>
-			<div>
-			
-			</div>
-        </div>
 
-        <div class="description">
-            Hanzi Deck is a Chinese character learning app designed to help you master strokes writing, memorize, and build vocabulary at your own pace and choice.<br>
-			<br>
-			<ul>
-			<li> Character Strokes Writing<br>
-			Learn to write character stroke orders and composition.<br></li>
-			<br>
-			<li> Thousands of Available Characters<br>
-			Over 9574 simplified and traditional characters available in total.<br></li>
-			<br>
-			<li> Custom Decks<br>
-			Create your own decks and add entries with Chinese characters/words/sentence, pinyin, zhuyin, and definition.<br></li>
-			<br>
-			<li> Cloze Deletion<br>
-			You can also put certain characters inside a closure 【...】 in a sentence to only include those specific characters in the quiz.<br></li>
-			<br>
-			<li> Built-in HSK & TOCFL Decks<br>
-			Ready-to-use decks aligned with the HSK syllabus, both simplified and traditional, from HSK 1 to HSK 9. Also, TOCFL decks from Level 1 to Level 7.<br></li>
-			<br>
-			<li> Practice & Quiz Modes<br>
-			Learn through structured practice or test your knowledge with blind writing quizzes.<br></li>
-			<br>
-			<li> Voice<br>
-			Text-to-speech to learn pronunciation.<br></li>
-			<br>
-			<li> Dictionary<br>
-			Look up individual Chinese characters anytime with following information: pinyin, zhuyin (bopomofo), definition, radical, etymology, strokes animation, sound, and immediate practice mode.<br></li>
-			<br>
-			<li> Mastery Score<br>
-			Track your progress with a mastery score to see how well you’ve learned each character.<br></li>
-			<br>
-			<li> Balanced Mastery<br>
-			Adjust character frequency in each set of quiz based on your mastery score.<br></li>
-			<br>
-			<li> Decks Sharing<br>
-			Use the export-import feature to share decks.<br></li>
-			<br>
-			<li> Anki Export/Import<br>
-			Export your decks from Anki using .apkg files to import it in Hanzi Deck. You can also export from Hanzi Deck to Anki!<br></li>
-			<br>
-			<li> Mini Games<br>
-			Train your character recognition with mini games. There are character similarity quiz, and fast-typing mini-games for both pinyin and zhuyin!<br></li>
-			<br>
-			</ul>
-			Simple, straightforward, and targeted for Mandarin learners at any level!<br>
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#top" class="brand-link" aria-label="Springtome Interactive Home">
+                <img src="./images/springtome_divine_icon_dark.png" alt="Springtome Interactive Mark" class="brand-mark" width="36" height="36">
+                <span class="brand-text">
+                    <span class="brand-title">SPRINGTOME</span>
+                    <span class="brand-sub">INTERACTIVE</span>
+                </span>
+            </a>
+
+            <nav aria-label="Primary Navigation">
+                <ul class="nav-links">
+                    <li><a href="#apps">Apps</a></li>
+                    <li><a href="./hanzideck/index.html">Hanzi Deck</a></li>
+                    <li><a href="./tomeu/index.html">Tomeu</a></li>
+                    <li><a href="#community">Community</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://discord.gg/NN4qtDt2p3" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-track="discord">
+                    <i class="fab fa-discord"></i>
+                    Discord
+                </a>
+                <a href="https://ko-fi.com/hanzideck" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-track="donate">
+                    <i class="fa-solid fa-heart"></i>
+                    Support
+                </a>
+            </div>
+
+            <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
         </div>
-		
-		<br>
-		<br>
-		<a id="discord-button" class="copyright" href="https://discord.gg/NN4qtDt2p3" target="_blank">Discord</a>
-		<a class="copyright" href="./pages/privacypolicy.html" target="_blank">Privacy Policy</a>
-		<br>
-		<a id="copyright_text" class="copyright">© 2025 Springtome Interactive</a>
-    </div>
-	
-	<script>
-	var copyrightText = document.getElementById("copyright_text");
-	copyrightText.innerHTML = "© " + new Date().getFullYear() + " Springtome Interactive";
-	
-	const urlParams = new URLSearchParams(window.location.search);
-    const ref = urlParams.get('ref');
-    if (ref == 1) {
-		var playstoreButton = document.getElementById("google-playstore-button");
-		playstoreButton.href = "./pages/googleplaystore.html?ref=1";
-		
-		var donateButton = document.getElementById("donate-button");
-		donateButton.href = "./pages/donate.html?ref=1";
-		
-		var discordButton = document.getElementById("discord-button");
-		discordButton.href = "./pages/discord.html?ref=1";
-	}
-	</script>
+    </header>
+
+    <main id="top">
+        <!-- Studio Hero -->
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-lockup">
+                    <img src="./images/springtome_divine_mark_transparent.png" alt="Springtome Interactive Emblem" class="hero-mark" width="92" height="92">
+                    <div class="hero-divider" aria-hidden="true"></div>
+                    <div class="hero-wordmark">
+                        <h1>SPRINGTOME</h1>
+                        <span class="hero-subtitle-brand">INTERACTIVE</span>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#apps" class="btn btn-primary">
+                        View Apps
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                    <a href="https://discord.gg/NN4qtDt2p3" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-track="discord">
+                        <i class="fab fa-discord"></i>
+                        Join Discord
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Apps Showcase Overview -->
+        <section class="section" id="apps">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">
+                        <span class="diamond" aria-hidden="true"></span>
+                        Our Applications
+                        <span class="diamond" aria-hidden="true"></span>
+                    </span>
+                    <h2 class="section-title">Mandarin Learning Tools</h2>
+                    <p class="section-desc">
+                        Hanzi Deck for character writing, and Tomeu for reading and media immersion.
+                    </p>
+                </div>
+
+                <div class="apps-grid">
+                    <!-- Hanzi Deck Overview Card -->
+                    <article class="app-card app-card--hanzi">
+                        <a href="./hanzideck/index.html" class="app-card-banner">
+                            <img src="./images/HanziDeck_FeatureGraphic.png" alt="Hanzi Deck Feature Graphic" loading="lazy">
+                        </a>
+                        <div class="app-card-body">
+                            <div class="app-card-head">
+                                <img src="./images/HanziDeckLogoAdaptive.png" alt="Hanzi Deck Icon" class="app-card-icon" width="56" height="56">
+                                <div>
+                                    <h3 class="app-card-name"><a href="./hanzideck/index.html">Hanzi Deck</a></h3>
+                                    <p class="app-card-role">Chinese Character Strokes Writing &amp; SRS</p>
+                                </div>
+                            </div>
+                            <p class="app-card-summary">
+                                Master Chinese character stroke order, composition, and vocabulary at your own pace with 9,722 simplified &amp; traditional characters, custom decks, spaced repetition, and character recognition mini-games.
+                            </p>
+                            <div class="app-card-actions">
+                                <a id="google-playstore-button" href="https://play.google.com/store/apps/details?id=com.springtomeinteractive.hanzideck" target="_blank" rel="noopener noreferrer" class="btn btn-hanzi" data-track="hanzideck-play">
+                                    <i class="fab fa-google-play"></i>
+                                    Google Play
+                                </a>
+                                <a href="./hanzideck/index.html" class="btn btn-outline">
+                                    Learn More
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Tomeu Overview Card -->
+                    <article class="app-card app-card--tomeu">
+                        <a href="./tomeu/index.html" class="app-card-banner">
+                            <img src="./images/featured_image.png" alt="Tomeu Feature Graphic" loading="lazy">
+                        </a>
+                        <div class="app-card-body">
+                            <div class="app-card-head">
+                                <img src="./images/TomeuLogoBG512.png" alt="Tomeu Icon" class="app-card-icon app-card-icon--light" width="56" height="56">
+                                <div>
+                                    <h3 class="app-card-name"><a href="./tomeu/index.html">Tomeu</a></h3>
+                                    <p class="app-card-role">Mandarin Reader, Video Player &amp; Sentence Mining</p>
+                                </div>
+                            </div>
+                            <p class="app-card-summary">
+                                Turn Chinese e-books, web novels, YouTube videos, and local media into an active study workflow with instant tap dictionary, dual subtitles, offline AI subtitle generation, and flashcards.
+                            </p>
+                            <div class="app-card-actions">
+                                <a href="https://play.google.com/store/apps/details?id=com.springtomeinteractive.tomeu" target="_blank" rel="noopener noreferrer" class="btn btn-tomeu">
+                                    <i class="fab fa-google-play"></i>
+                                    Google Play
+                                </a>
+                                <a href="./tomeu/index.html" class="btn btn-outline">
+                                    Learn More
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community & Support -->
+        <section class="section" id="community">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">
+                        <span class="diamond" aria-hidden="true"></span>
+                        Community &amp; Support
+                        <span class="diamond" aria-hidden="true"></span>
+                    </span>
+                    <h2 class="section-title">Community &amp; Support</h2>
+                    <p class="section-desc">
+                        Report bugs, share decks, hang out, or help fund future updates.
+                    </p>
+                </div>
+
+                <div class="community-grid">
+                    <div class="community-card">
+                        <div class="community-icon"><i class="fab fa-discord"></i></div>
+                        <h3>Discord</h3>
+                        <p>
+                            Ask questions, report bugs, share custom decks, follow development updates, or simply just to hang out!
+                        </p>
+                        <a id="discord-button" href="https://discord.gg/NN4qtDt2p3" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                            <i class="fab fa-discord"></i>
+                            Join Discord
+                        </a>
+                    </div>
+
+                    <div class="community-card">
+                        <div class="community-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                        <h3>Support Development</h3>
+                        <p>
+                            Support us on Ko-fi to help maintain Hanzi Deck and Tomeu and fund an iOS version.
+                        </p>
+                        <a id="donate-button" href="https://ko-fi.com/hanzideck" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fa-solid fa-mug-hot"></i>
+                            Donate on Ko-fi
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <span id="copyright_text" class="footer-copy">&copy; 2026 Springtome Interactive</span>
+
+                <ul class="footer-links">
+                    <li><a href="./pages/privacypolicy.html" target="_blank" rel="noopener noreferrer">Hanzi Deck Privacy Policy</a></li>
+                    <li><a href="./pages/privacypolicy-tomeu.html" target="_blank" rel="noopener noreferrer">Tomeu Privacy Policy</a></li>
+                    <li><a href="./pages/delete-account.html">Delete Account</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
 </body>
 </html>

@@ -1,0 +1,5 @@
+{
+    "iteration": 17,
+    "version": "1.8.5",
+    "message": "• Membuka playlist kini otomatis menggulir ke item yang sedang diputar.\n• Pemutaran video dijeda sementara saat membuat atau menerjemahkan subtitle, lalu dilanjutkan otomatis setelah selesai.\n• Video kini diputar otomatis saat dibuka jika subtitle utama sudah dimuat.\n• Peningkatan akurasi Pinyin untuk 娜 (nà), 姊姊 (jiějie), dan 學姊 (xuéjiě)."
+}
