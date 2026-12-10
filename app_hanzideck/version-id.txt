@@ -1,5 +1,5 @@
 {
-    "iteration": 31,
-    "version": "1.18.3",
-    "message": "• Pembaruan deck TOCFL\n• Perbaikan tombol Impor deck TOCFL yang mengimpor deck yang salah"
+    "iteration": 32,
+    "version": "1.19.0",
+    "message": "• Fitur Baru: Sinkronisasi Cloud\n• Text-to-Speech sekarang menyuarakan sesuai Pinyin atau Zhuyin yang tertulis\n• Menghapus fitur Nyalakan Kuis Komposisi karena sekarang sudah bisa dimatikan melalui fitur Urutan Box Latihan\n• Peningkatan performa"
 }

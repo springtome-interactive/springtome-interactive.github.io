@@ -1,5 +1,5 @@
 {
-    "iteration": 31,
-    "version": "1.18.3",
-    "message": "• TOCFL deck updates\n• Fixed an issue where TOCFL deck import buttons imported the wrong deck"
+    "iteration": 32,
+    "version": "1.19.0",
+    "message": "• New Feature: Cloud Sync\n• Text-to-Speech now respects the Pinyin and Zhuyin as actually written\n• Removed Enable Composition Quiz option as it can already be configured through Practice Box Order\n• Performance improvements"
 }
