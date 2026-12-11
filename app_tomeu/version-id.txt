@@ -1,5 +1,5 @@
 {
-    "iteration": 17,
-    "version": "1.8.5",
-    "message": "• Membuka playlist kini otomatis menggulir ke item yang sedang diputar.\n• Pemutaran video dijeda sementara saat membuat atau menerjemahkan subtitle, lalu dilanjutkan otomatis setelah selesai.\n• Video kini diputar otomatis saat dibuka jika subtitle utama sudah dimuat.\n• Peningkatan akurasi Pinyin untuk 娜 (nà), 姊姊 (jiějie), dan 學姊 (xuéjiě)."
+    "iteration": 18,
+    "version": "1.9.0",
+    "message": "• Peningkatan akurasi subtitle AI offline: pengurangan repetisi baris, pengurangan gangguan dari efek suara, dan deteksi suara yang lebih baik.\n• Text-to-Speech pada sheet kosakata yang ditambahkan dan di Review kini mengikuti Phonetic sesuai yang benar-benar ditulis pengguna.\n• Video Player: Menambahkan kontrol kecepatan & volume, tata letak fullscreen yang disempurnakan, serta memperbaiki pengulangan subtitle & pemilihan teks.\n• Pencarian Kamus: Simpan hingga 15 pencarian terbaru.\n• Continue Playlist card kini dimuat lebih cepat saat aplikasi dibuka."
 }
