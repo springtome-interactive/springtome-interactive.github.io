@@ -1,5 +1,5 @@
 {
-    "iteration": 32,
-    "version": "1.19.0",
-    "message": "• New Feature: Cloud Sync\n• Text-to-Speech now respects the Pinyin and Zhuyin as actually written\n• Removed Enable Composition Quiz option as it can already be configured through Practice Box Order\n• Performance improvements"
+    "iteration": 33,
+    "version": "1.19.1",
+    "message": "• Pre-quiz ads are now shorter and skippable.\n• Fixed an issue where ads could reappear for users who purchased ad removal or have an active subscription, especially when opening the app offline or on a weak connection."
 }
